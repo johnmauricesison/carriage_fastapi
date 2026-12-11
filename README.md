@@ -1,6 +1,6 @@
 # 🚅 Real-Time Train Occupancy Monitoring System (RTOMS)
 
-**Author:** John Maurice P. Sison  
+**Author:** John Maurice P. Sison  & Belson Gabriel Tan
 **Date:** April 22, 2025  
 
 ---
